@@ -56,11 +56,6 @@ This project emphasizes:
 
 ---
 
-## 📸 Preview (coming soon)
-
-A preview image or GIF will be added once final rendering screenshots are exported.
-
----
 
 ### Author
 
